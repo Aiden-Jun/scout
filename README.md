@@ -1,6 +1,6 @@
 # meshnode
 
-![Finished build v1](images/device_prototype.jpg)
+![Assembly render](images/assembly_render.png)
 
 A screenless Meshtastic node built around a Seeed Studio XIAO nRF52840 and a Wio-SX1262 LoRa module.
 
