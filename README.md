@@ -1,6 +1,6 @@
 # Scout
 
-![Assembly render](images/assembly_render_white.png)
+<img src="images/assembly_render_white.png" alt="Assembly render" width="400">
 
 A screenless Meshtastic node built around a Seeed Studio XIAO nRF52840 and a Wio-SX1262 LoRa module.
 
