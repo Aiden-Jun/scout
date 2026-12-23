@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "meshnode.kicad_pro",
+    "filename": "scout.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -526,8 +526,8 @@
       "netlist": "",
       "plot": "Gerber/",
       "specctra_dsn": "",
-      "step": "meshnode.step",
-      "vrml": "meshnode.wrl"
+      "step": "scout.step",
+      "vrml": "scout.wrl"
     },
     "page_layout_descr_file": ""
   },
@@ -656,7 +656,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "meshnode.kicad_sch",
+        "filename": "scout.kicad_sch",
         "name": "mesh",
         "uuid": "bb9569cd-f6ff-4a1f-8fe1-760fee394e23"
       }

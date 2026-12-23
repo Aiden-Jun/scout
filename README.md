@@ -1,6 +1,6 @@
-# meshnode
+# Scout
 
-![Assembly render](images/assembly_render.png)
+![Assembly render](images/assembly_render_white.png)
 
 A screenless Meshtastic node built around a Seeed Studio XIAO nRF52840 and a Wio-SX1262 LoRa module.
 
@@ -14,10 +14,10 @@ A screenless Meshtastic node built around a Seeed Studio XIAO nRF52840 and a Wio
 
 ## Repo contents
 
-- `meshnode.kicad_pro` / `.kicad_sch` / `.kicad_pcb` — KiCad 8 project
-- `meshnode.step` / `.wrl` — 3D board exports
+- `scout.kicad_pro` / `.kicad_sch` / `.kicad_pcb` — KiCad 8 project
+- `scout.step` / `.wrl` — 3D board exports
 - `Gerber/` — fabrication outputs (Gerbers + drill files)
 
 ## Building
 
-Open `meshnode.kicad_pro` in KiCad. Run ERC and DRC before sending to fab
+Open `scout.kicad_pro` in KiCad. Run ERC and DRC before sending to fab

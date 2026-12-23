@@ -9,7 +9,7 @@
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "meshnode",
+      "Name": "scout",
       "GUID": "6d657368-6e6f-4646-952e-6b696361645f",
       "Revision": "rev?"
     },
@@ -32,47 +32,47 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "meshnode-F_Cu.gbr",
+      "Path": "scout-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-B_Cu.gbr",
+      "Path": "scout-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-F_Paste.gbr",
+      "Path": "scout-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-B_Paste.gbr",
+      "Path": "scout-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-F_Silkscreen.gbr",
+      "Path": "scout-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-B_Silkscreen.gbr",
+      "Path": "scout-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "meshnode-F_Mask.gbr",
+      "Path": "scout-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "meshnode-B_Mask.gbr",
+      "Path": "scout-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "meshnode-Edge_Cuts.gbr",
+      "Path": "scout-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

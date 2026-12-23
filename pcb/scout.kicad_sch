@@ -1978,7 +1978,7 @@
 			(uuid "b815906e-ba95-4e49-b5eb-4c2811582926")
 		)
 		(instances
-			(project "meshnode"
+			(project "scout"
 				(path "/bb9569cd-f6ff-4a1f-8fe1-760fee394e23"
 					(reference "U1")
 					(unit 1)
@@ -2061,7 +2061,7 @@
 			(uuid "3e83f0af-4e4d-4cdb-96ad-afc502e52824")
 		)
 		(instances
-			(project "meshnode"
+			(project "scout"
 				(path "/bb9569cd-f6ff-4a1f-8fe1-760fee394e23"
 					(reference "SW2")
 					(unit 1)
@@ -2143,7 +2143,7 @@
 			(uuid "ddb8c90b-4279-4d37-954d-13d50bcda96b")
 		)
 		(instances
-			(project "meshnode"
+			(project "scout"
 				(path "/bb9569cd-f6ff-4a1f-8fe1-760fee394e23"
 					(reference "J1")
 					(unit 1)
@@ -2253,7 +2253,7 @@
 			(uuid "632a1b65-30a2-4446-b893-a9e0d186e12e")
 		)
 		(instances
-			(project "meshnode"
+			(project "scout"
 				(path "/bb9569cd-f6ff-4a1f-8fe1-760fee394e23"
 					(reference "U2")
 					(unit 1)

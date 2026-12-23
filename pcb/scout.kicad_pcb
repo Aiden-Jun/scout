@@ -240,7 +240,7 @@
 		)
 		(path "/1baf0ce8-c514-46bb-8bfa-70b102ebacef")
 		(sheetname "/")
-		(sheetfile "meshnode.kicad_sch")
+		(sheetfile "scout.kicad_sch")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 17.78 -1.987)
@@ -857,7 +857,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a89a2068-66e8-4376-b8e0-4fea05f39ca4")
 		(sheetname "/")
-		(sheetfile "meshnode.kicad_sch")
+		(sheetfile "scout.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1505,7 +1505,7 @@
 		)
 		(path "/b3d1eccc-dbc8-4655-9d83-d816786f38cb")
 		(sheetname "/")
-		(sheetfile "meshnode.kicad_sch")
+		(sheetfile "scout.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1823,7 +1823,7 @@
 		)
 		(path "/a7a424a3-e4a9-4ef7-bc6c-5af561ef3ddb")
 		(sheetname "/")
-		(sheetfile "meshnode.kicad_sch")
+		(sheetfile "scout.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
