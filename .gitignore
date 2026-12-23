@@ -13,3 +13,4 @@ _autosave-*
 fp-info-cache
 *.kicad_prl
 *-unsaved-export-*
+brag-output/
